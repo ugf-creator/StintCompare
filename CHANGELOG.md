@@ -18,6 +18,27 @@ il riquadro "Verify your download" (SHA-256 dello zip + link VirusTotal) lo aggi
 - ...
 -->
 
+## [1.1.1] - 2026-11-30
+### English
+- Tyres changed at a stop: the tyres changed start the next stint from 100%; a stale tread reading (the same as the previous stop) is no longer taken; going to the garage after the race no longer marks all tyres as changed.
+- Tyres tab: the "on track (surface)" values only for practice, test and warm-up stints with live tyres on; they no longer carry over from an earlier session.
+- Degradation: the fuel average of each block counts every lap (out-lap, slow and yellow laps too); the pace stays on the representative laps.
+- Compare tab: tread left shown as B − A, green when A wore less, red when it wore more, amber when the same.
+- Overlay: the wind circle no longer moves when the speed goes to two digits.
+- The SimHub button blinks slowly when a newer dashboard is out.
+
+### Italiano
+- Gomme cambiate a una sosta: le gomme cambiate ripartono da 100% nello stint dopo; una lettura del battistrada vecchia (uguale alla sosta precedente) non viene più presa; andare al garage dopo la gara non segna più tutte le gomme come cambiate.
+- Scheda Gomme: i valori "in pista (superficie)" solo per gli stint di prova, test e warmup con le temperature live attive; non restano più da una sessione precedente.
+- Degrado: il consumo medio di carburante di ogni blocco conta tutti i giri (anche uscita dai box, giri lenti e in gialla); il passo resta sui giri rappresentativi.
+- Scheda Confronto: battistrada rimasto mostrato come B − A, verde se A ha consumato meno, rosso se di più, ambra se uguale.
+- Overlay: il cerchio del vento non si sposta più quando la velocità passa a due cifre.
+- Il tasto SimHub lampeggia lentamente quando esce una dashboard più nuova.
+
+### Verify your download / Verifica il download
+- SHA-256 (`StintCompare-1.1.1.zip`): `d8097c156af402d4b6aded79057638a4d9ddb15e02e1e79176d0909eb4d28a1a`
+- VirusTotal: https://www.virustotal.com/gui/file/d8097c156af402d4b6aded79057638a4d9ddb15e02e1e79176d0909eb4d28a1a
+
 ## [1.1.0] - 2026-11-28
 ### English
 - **SimHub dashboard**: a SimHub button at the top opens the page of "Stint Compare – SimHub Dashboard" and turns green when a newer dashboard is out; Settings > SimHub shows the version installed in SimHub and the latest published one (and whether it needs a newer Stint Compare). Also sky (`skies`) and rain (`rainPct`) for the dashboard (data contract revision 10).
