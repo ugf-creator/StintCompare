@@ -18,6 +18,25 @@ il riquadro "Verify your download" (SHA-256 dello zip + link VirusTotal) lo aggi
 - ...
 -->
 
+## [1.2.0] - 2026-12-03
+### English
+- **Pace car on the track map**: during a caution in a race the overlay draws the track with the pace car (white "PC" marker) and your car (yellow marker with your number) over the lap columns of the standings, from when the pace car is on track until it goes back to the pits. A yellow asterisk next to TRACK says the track has a saved map.
+- The map is made by itself on your PC: from the telemetry files iRacing saves (Documents\iRacing\telemetry, read while iRacing is closed, so your tracks have a map right away), or live from one of your clean laps (in the car, on track, no pits, no incidents). The best one is kept per track and layout, and made again when iRacing updates the track. No data downloaded, no third-party assets.
+- Settings, its own section: switch the pace car map on or off, how many track maps are saved, a button to rebuild them and one to open their folder (Documents\StintCompare\TrackMaps; each file has the track's name).
+- SimHub: the pace car, your car (with its number), the track outline, whether the option is on and whether the track has a saved map, for the dashboard. 
+- Tyres changed at a stop: read from iRacing's pit service while the crew works and written as soon as you leave the box, on the stint that ended with the stop.
+
+### Italiano
+- **Pace car sulla mappa della pista**: durante una caution in gara l'overlay disegna la pista con la pace car (segnalino bianco "PC") e la tua macchina (segnalino giallo con il tuo numero) da quando la pace car è in pista finché rientra ai box. Un asterisco giallo accanto a PISTA indica che la pista ha una mappa salvata.
+- La mappa si crea da sola sul tuo PC: dai file di telemetria che iRacing salva (Documenti\iRacing\telemetry, letti quando iRacing è chiuso, così le tue piste hanno subito la mappa), oppure in diretta con un tuo giro pulito (in macchina, in pista, senza box né incidenti). Viene tenuta la migliore per ogni pista e configurazione, e rifatta quando iRacing aggiorna la pista. Niente dati scaricati, nessun materiale di terzi.
+- Impostazioni, in una sezione a parte: attivare o spegnere la mappa della pace car, quante mappe sono salvate, un tasto per rigenerarle e uno per aprire la loro cartella (Documenti\StintCompare\TrackMaps; ogni file ha il nome della pista).
+- SimHub: pace car, la tua macchina (con il numero), contorno della pista, se l'opzione è attiva e se la pista ha una mappa salvata, per la dashboard. 
+- Gomme cambiate ai box: lette dal servizio ai box di iRacing mentre la squadra lavora e scritte appena lasci il box.
+
+### Verify your download / Verifica il download
+- SHA-256 (`StintCompare-1.2.0.zip`): `7374233ec3d74dd7a275dce1ff337095183545e326631296b7c42b088c29d39c`
+- VirusTotal: https://www.virustotal.com/gui/file/7374233ec3d74dd7a275dce1ff337095183545e326631296b7c42b088c29d39c
+
 ## [1.1.1] - 2026-11-30
 ### English
 - Tyres changed at a stop: the tyres changed start the next stint from 100%; a stale tread reading (the same as the previous stop) is no longer taken; going to the garage after the race no longer marks all tyres as changed.

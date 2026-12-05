@@ -38,7 +38,6 @@ See [CHANGELOG.md](CHANGELOG.md).
 ## SimHub dashboard (phone, tablet, USB monitor)
 
 **[Stint Compare – SimHub Dashboard](https://github.com/ugf-creator/StintCompare-SimHub-Dashboard)** shows the overlay's values in a SimHub dashboard, on a phone, a tablet or a USB monitor. It is a separate download with its own releases.
-
 1. In Stint Compare: **Settings > SimHub > Publish the data for SimHub** (off by default; local only, no network).
 2. Install the plugin and import the dashboard from the dashboard's latest release.
 3. The **SimHub** button at the top of Stint Compare opens the dashboard's page and turns green when a newer dashboard is out; Settings > SimHub shows the version installed in SimHub and the latest published one.

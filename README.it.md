@@ -33,7 +33,6 @@ Stint Compare registra i tuoi giri in iRacing e ti aiuta a capire passo, consumo
 ## Dashboard SimHub (telefono, tablet, monitor USB)
 
 **[Stint Compare – SimHub Dashboard](https://github.com/ugf-creator/StintCompare-SimHub-Dashboard)** mostra i valori dell'overlay in una dashboard di SimHub, su un telefono, un tablet o un monitor USB. È un download separato, con le sue release.
-
 1. In Stint Compare: **Impostazioni > SimHub > Pubblica i dati per SimHub** (spento di partenza; solo su questo PC, niente rete).
 2. Installa il plugin e importa la dashboard dall'ultima release della dashboard.
 3. Il tasto **SimHub** in alto in Stint Compare apre la pagina della dashboard e diventa verde quando ne esce una più nuova; in Impostazioni > SimHub vedi la versione installata in SimHub e l'ultima pubblicata.
