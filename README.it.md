@@ -4,7 +4,7 @@
 
 **Analisi degli stint e overlay in diretta, gratuiti, per iRacing: confronta passo, usura gomme, carburante e setup, giro per giro.**
 
-![Stint Compare](docs/images/it_0_library.png)
+![Stint Compare](docs/images/manual/en_4_compare.png)
 
 Stint Compare registra i tuoi giri in iRacing e ti aiuta a capire passo, consumo gomme, carburante e setup, confrontandoti con te stesso e con gli altri piloti.
 
@@ -39,8 +39,8 @@ Stint Compare registra i tuoi giri in iRacing e ti aiuta a capire passo, consumo
 
 ## Documentazione
 
-- 📖 [Manuale d'uso (Italiano, PDF)](docs/StintCompare_Manuale_IT.pdf)
-- 📖 [User manual (English, aggiornato)](docs/MANUAL.md)
+- 📖 [Manuale d'uso (Italiano)](docs/StintCompare_Manuale_IT.pdf)
+- 📖 [User manual (English)](docs/StintCompare_Manual_EN.pdf)
 
 ## Avviso di Windows SmartScreen
 
