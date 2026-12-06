@@ -18,6 +18,21 @@ il riquadro "Verify your download" (SHA-256 dello zip + link VirusTotal) lo aggi
 - ...
 -->
 
+## [1.3.0] - 2026-12-06
+### English
+- **PitWall inside Stint Compare**: a PitWall button at the top opens its own window, which starts the programs of your session in order (with the waits between them) and closes them in reverse order (politely first, then forced; extra processes first), with Stop to interrupt. Same logic as the stand-alone PitWall: include or exclude programs, drag to change the order, options per program (close at the end, close at once, wait, arguments, note), add programs from the Start menu and desktop shortcuts or by browsing, monitors as normal desktop or Surround through DisplayMagician.
+- The list is kept in Documents\StintCompare\PitWall\programmi.json, in the same format as PitWall (the first time it is copied from Documents\PitWall, which is only read). Texts follow Stint Compare's language.
+- A stint started from the garage (getting back into the car) always starts on new tyres at 100%: the pit box could still show the worn tyres of the run before, so a run stopped after a few laps and restarted looked like a stint on used tyres. The run before is marked as ended with all four tyres replaced.
+
+### Italiano
+- **PitWall dentro Stint Compare**: un tasto PitWall in alto apre la sua finestra, che avvia i programmi della sessione in ordine (con le attese tra uno e l'altro) e li chiude in ordine inverso (prima gentilmente, poi forzando; prima i processi extra), con Ferma per interrompere. Stessa logica del PitWall indipendente: includere o escludere i programmi, trascinarli per cambiare l'ordine, opzioni per programma (chiusura a fine sessione, chiusura immediata, attesa, argomenti, nota), aggiunta dai collegamenti del menu Start e del desktop o sfogliando, monitor come desktop normale o Surround tramite DisplayMagician.
+- L'elenco sta in Documenti\StintCompare\PitWall\programmi.json, nello stesso formato di PitWall (la prima volta viene copiato da Documenti\PitWall, che viene solo letto). I testi seguono la lingua di Stint Compare.
+- Uno stint che parte dal garage (rientrando in macchina) parte sempre con gomme nuove al 100%: il box poteva mostrare ancora le gomme consumate del giro prima, così una prova interrotta dopo pochi giri e ripartita sembrava uno stint con gomme usate. Lo stint precedente risulta chiuso con tutte e 4 le gomme sostituite.
+
+### Verify your download / Verifica il download
+- SHA-256 (`StintCompare-1.3.0.zip`): `99d1a02f5b9a07c9a454ef753decb587d2ba85238b78524bd1a10c0abc62a55d`
+- VirusTotal: https://www.virustotal.com/gui/file/99d1a02f5b9a07c9a454ef753decb587d2ba85238b78524bd1a10c0abc62a55d
+
 ## [1.2.0] - 2026-12-03
 ### English
 - **Pace car on the track map**: during a caution in a race the overlay draws the track with the pace car (white "PC" marker) and your car (yellow marker with your number) over the lap columns of the standings, from when the pace car is on track until it goes back to the pits. A yellow asterisk next to TRACK says the track has a saved map.

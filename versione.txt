@@ -1,9 +1,9 @@
-versione_pubblica=1.2.0
+versione_pubblica=1.3.0
 versione=1.4.9
-download=https://github.com/ugf-creator/StintCompare/releases/download/v1.2.0/StintCompare-1.2.0.zip
-note=Novità di Stint Compare 1.2.0|Durante una caution l'overlay mostra la pista con la pace car|La mappa si crea da sola dai tuoi giri puliti, solo sul tuo PC|Anche per la dashboard SimHub
-note_en=What's new in Stint Compare 1.2.0|During a caution the overlay shows the track with the pace car|The map is made by itself from your clean laps, only on your PC|Also for the SimHub dashboard
-note_es=Novedades de Stint Compare 1.2.0|Durante una caution el overlay muestra la pista con el pace car|El mapa se crea solo con tus vueltas limpias, solo en tu PC|También para el dashboard de SimHub
-note_de=Neu in Stint Compare 1.2.0|Während einer Caution zeigt das Overlay die Strecke mit dem Pace Car|Die Karte entsteht von selbst aus deinen sauberen Runden, nur auf deinem PC|Auch für das SimHub-Dashboard
-note_fr=Nouveautés de Stint Compare 1.2.0|Pendant une caution l'overlay montre la piste avec le pace car|La carte se crée toute seule avec tes tours propres, seulement sur ton PC|Aussi pour le dashboard SimHub
+download=https://github.com/ugf-creator/StintCompare/releases/download/v1.3.0/StintCompare-1.3.0.zip
+note=Novità di Stint Compare 1.3.0|PitWall dentro Stint Compare: un tasto apre la finestra che avvia e chiude i programmi della sessione|Gli stint che partono dal garage partono sempre con gomme nuove al 100%
+note_en=What's new in Stint Compare 1.3.0|PitWall inside Stint Compare: a button opens the window that starts and closes the programs of your session|Stints started from the garage always start on new tyres at 100%
+note_es=Novedades de Stint Compare 1.3.0|PitWall dentro de Stint Compare: un botón abre la ventana que inicia y cierra los programas de la sesión|Los stints que salen del garaje empiezan siempre con neumáticos nuevos al 100%
+note_de=Neu in Stint Compare 1.3.0|PitWall in Stint Compare: ein Knopf öffnet das Fenster, das die Programme der Session startet und schließt|Stints aus der Garage beginnen immer mit neuen Reifen bei 100%
+note_fr=Nouveautés de Stint Compare 1.3.0|PitWall dans Stint Compare : un bouton ouvre la fenêtre qui lance et ferme les programmes de la session|Les stints qui partent du garage commencent toujours avec des pneus neufs à 100%
 dona=https://ko-fi.com/stintcompare
