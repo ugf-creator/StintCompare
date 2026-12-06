@@ -44,7 +44,6 @@ See [CHANGELOG.md](CHANGELOG.md).
 
 ## Documentation
 
-- 📖 [User manual (English, up to date)](docs/MANUAL.md)
 - 📖 [User manual (English, PDF, older version)](docs/StintCompare_Manual_EN.pdf)
 - 📖 [Manuale d'uso (Italiano)](docs/StintCompare_Manuale_IT.pdf)
 
