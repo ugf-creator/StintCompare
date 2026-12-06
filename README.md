@@ -4,7 +4,7 @@
 
 **Free stint analysis and live overlay for iRacing: compare pace, tyre wear, fuel and setups, lap by lap.**
 
-![Stint Compare](docs/images/en_0_library.png)
+![Stint Compare](docs/images/en_4_compare.png)
 
 Stint Compare records your laps in iRacing and helps you understand pace, tyre wear, fuel and setup, comparing you with yourself and with other drivers.
 
