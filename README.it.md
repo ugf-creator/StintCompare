@@ -39,8 +39,8 @@ Stint Compare registra i tuoi giri in iRacing e ti aiuta a capire passo, consumo
 
 ## Documentazione
 
-- 📖 [Manuale d'uso (Italiano)](docs/Manuale_IT.md)
-- 📖 [User manual (English)](docs/Manual_EN.md)
+- 📖 [Manuale d'uso (Italiano, PDF)](docs/StintCompare_Manuale_IT.pdf)
+- 📖 [User manual (English, aggiornato)](docs/MANUAL.md)
 
 ## Avviso di Windows SmartScreen
 

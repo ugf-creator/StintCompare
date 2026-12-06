@@ -18,6 +18,19 @@ il riquadro "Verify your download" (SHA-256 dello zip + link VirusTotal) lo aggi
 - ...
 -->
 
+## [1.3.1] - 2026-12-06
+### English
+- Tires tab: the inner-outer temperature difference ("Delta I-O") and the pressure's heat rise showed a text code instead of their label; fixed in all 5 languages.
+- New up-to-date English user manual with screenshots: [docs/MANUAL.md](docs/MANUAL.md).
+
+### Italiano
+- Scheda Gomme: la differenza di temperatura interna-esterna ("Delta I-O") e l'incremento termico della pressione mostravano un codice al posto della scritta; corretto in tutte e 5 le lingue.
+- Nuovo manuale d'uso in inglese aggiornato, con le schermate: [docs/MANUAL.md](docs/MANUAL.md).
+
+### Verify your download / Verifica il download
+- SHA-256 (`StintCompare-1.3.1.zip`): `7c8aec85acd2e713955b4b5e29617a176c6d25cbaf8d7284f3d03915d9aeb85e`
+- VirusTotal: https://www.virustotal.com/gui/file/7c8aec85acd2e713955b4b5e29617a176c6d25cbaf8d7284f3d03915d9aeb85e
+
 ## [1.3.0] - 2026-12-06
 ### English
 - **PitWall inside Stint Compare**: a PitWall button at the top opens its own window, which starts the programs of your session in order (with the waits between them) and closes them in reverse order (politely first, then forced; extra processes first), with Stop to interrupt. Same logic as the stand-alone PitWall: include or exclude programs, drag to change the order, options per program (close at the end, close at once, wait, arguments, note), add programs from the Start menu and desktop shortcuts or by browsing, monitors as normal desktop or Surround through DisplayMagician.
