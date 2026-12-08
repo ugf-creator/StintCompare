@@ -18,6 +18,29 @@ il riquadro "Verify your download" (SHA-256 dello zip + link VirusTotal) lo aggi
 - ...
 -->
 
+## [1.3.2] - 2026-12-07
+### English
+- Stints of yours saved before 1.3.0 that started from the garage are read as started on new tyres at 100%, also in the Report for AI (the database and the session files don't need to be changed).
+- Nothing is recorded while iRacing shows a replay: watching the replay after a race no longer adds stints. Each car's stint ends at the line under the chequered flag.
+- Race overlay: a car that retired shows the laps it is really behind (from the laps it had done, or iRacing's results), not as many laps as you have driven.
+- Settings > Overlay: two new choices for the race overlay, the order of the pit stop list (newest on top or at the bottom) and of the lap columns (newest lap on the left or on the right). The SimHub data contract (revision 13) passes both choices to the dashboard as `tyreStintsNewestFirst` and `lapColumnsNewestLeft`.
+- Race pace chart: the position shown next to each driver ("P1") and the order of the list come from iRacing's official results, saved with the race, no longer worked out from the laps recorded. Races saved before this version show no position.
+- Laps under yellow in a race: in COMPARE the lap delta shows "--" in yellow and is left out of the cumulative, which starts again from zero at the first green lap ("restart"), so a gap the caution wiped out (or a stop made under it) no longer counts. In the race overlay a lap column under yellow shows "--" in yellow for the other drivers and your time in yellow. Practice is unchanged. SimHub data contract revision 14: `lapColumnsCaution`.
+- LAPS tab, average pace box: the laps left out are grouped by reason with ranges, e.g. "over 35 laps (left out for caution 1-2, 4-7; for restart 3, 8)".
+
+### Italiano
+- Gli stint tuoi salvati prima della 1.3.0 partiti dal garage vengono letti come partiti con gomme nuove al 100%, anche nel Report per AI (non serve modificare il database né i file di sessione).
+- Mentre iRacing mostra un replay non viene registrato nulla: guardare il replay a fine gara non aggiunge più stint. Lo stint di ogni auto si chiude al traguardo sotto la bandiera a scacchi.
+- Overlay di gara: un'auto ritirata mostra i giri di distacco reali (dai giri che aveva fatto, o dai risultati di iRacing), non tanti giri quanti ne hai fatti tu.
+- Impostazioni > Overlay: due nuove scelte per l'overlay di gara, l'ordine dell'elenco delle soste (più recente in alto o in basso) e delle colonne dei giri (giro più recente a sinistra o a destra). Il contratto dati per SimHub (revisione 13) passa entrambe le scelte alla dashboard come `tyreStintsNewestFirst` e `lapColumnsNewestLeft`.
+- Grafico del passo gara: la posizione accanto a ogni pilota ("P1") e l'ordine dell'elenco vengono dai risultati ufficiali di iRacing, salvati con la gara, e non sono più calcolati dai giri registrati. Le gare salvate prima di questa versione non mostrano la posizione.
+- Giri in gialla in gara: nel CONFRONTO il delta del giro mostra "--" in giallo e non entra nel cumulativo, che riparte da zero al primo giro in verde ("ripartenza"): un distacco annullato dalla gialla (o da una sosta fatta durante la gialla) non conta più. Nell'overlay di gara una colonna di un giro in gialla mostra "--" in giallo per gli altri piloti e il tuo tempo in giallo. In prova non cambia nulla. Contratto dati SimHub revisione 14: `lapColumnsCaution`.
+- Tab GIRI, box passo medio: i giri esclusi sono raggruppati per motivo con intervalli, ad esempio "su 35 giri (esclusi per caution 1-2, 4-7; per ripartenza 3, 8)".
+
+### Verify your download / Verifica il download
+- SHA-256 (`StintCompare-1.3.2.zip`): `e9e1d8f53970453ef2dae9198d88f9d1fa413aefe23dcad462954726e19ff8a5`
+- VirusTotal: https://www.virustotal.com/gui/file/e9e1d8f53970453ef2dae9198d88f9d1fa413aefe23dcad462954726e19ff8a5
+
 ## [1.3.1] - 2026-12-06
 ### English
 - Tires tab: the inner-outer temperature difference ("Delta I-O") and the pressure's heat rise showed a text code instead of their label; fixed in all 5 languages.

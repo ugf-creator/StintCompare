@@ -1,9 +1,9 @@
-versione_pubblica=1.3.1
+versione_pubblica=1.3.2
 versione=1.4.9
-download=https://github.com/ugf-creator/StintCompare/releases/download/v1.3.1/StintCompare-1.3.1.zip
-note=Novità di Stint Compare 1.3.1|Scheda Gomme: tornano le scritte Delta I-O e Incremento termico in tutte le lingue|Nuovo manuale d'uso in inglese con le schermate
-note_en=What's new in Stint Compare 1.3.1|Tires tab: the Delta I-O and Heat rise labels are back in every language|New English user manual with screenshots
-note_es=Novedades de Stint Compare 1.3.1|Pestaña Neumáticos: vuelven las etiquetas Delta I-O y Aumento en caliente en todos los idiomas|Nuevo manual de usuario en inglés con capturas
-note_de=Neu in Stint Compare 1.3.1|Reifen-Tab: die Beschriftungen Delta I-O und Anstieg warm sind in allen Sprachen zurück|Neues englisches Benutzerhandbuch mit Bildschirmfotos
-note_fr=Nouveautés de Stint Compare 1.3.1|Onglet Pneus : les libellés Delta I-O et Hausse à chaud reviennent dans toutes les langues|Nouveau manuel d'utilisation en anglais avec captures d'écran
+download=https://github.com/ugf-creator/StintCompare/releases/download/v1.3.2/StintCompare-1.3.2.zip
+note=Novità di Stint Compare 1.3.2|Guardare il replay a fine gara non registra più altri stint|Le auto ritirate mostrano i giri di distacco reali nell'overlay di gara|Gli stint vecchi partiti dal garage risultano con gomme nuove al 100%
+note_en=What's new in Stint Compare 1.3.2|Watching the replay after a race no longer records extra stints|Retired cars show the laps they are really behind in the race overlay|Older stints started from the garage are shown on new tyres at 100%
+note_es=Novedades de Stint Compare 1.3.2|Ver la repetición al final de la carrera ya no registra más stints|Los coches retirados muestran las vueltas de diferencia reales en el overlay de carrera|Los stints antiguos que salieron del garaje aparecen con neumáticos nuevos al 100%
+note_de=Neu in Stint Compare 1.3.2|Das Replay nach dem Rennen zeichnet keine zusätzlichen Stints mehr auf|Ausgeschiedene Autos zeigen im Renn-Overlay den echten Rundenrückstand|Ältere Stints aus der Garage werden mit neuen Reifen bei 100% gezeigt
+note_fr=Nouveautés de Stint Compare 1.3.2|Regarder le replay après la course n'enregistre plus d'autres stints|Les voitures abandonnées montrent leur vrai retard en tours dans l'overlay de course|Les anciens stints partis du garage apparaissent avec des pneus neufs à 100%
 dona=https://ko-fi.com/stintcompare
